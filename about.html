@@ -8,7 +8,8 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="modinatheme">
-  <meta name="description" content="Find out more about Nishok Hospital, a Balaghat clinic known for compassionate orthopedic and skin treatment. Book a visit today.">
+  <meta name="description"
+    content="Find out more about Nishok Hospital, a Balaghat clinic known for compassionate orthopedic and skin treatment. Book a visit today.">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-34GX2229ZB"></script>
   <script>
@@ -22,7 +23,7 @@
   <!-- ======== Page title ============ -->
   <title>About Us | Nishok Hospital, Balaghat</title>
   <!--<< Favicon >>-->
-  <link rel="shortcut icon" href="assets/img/favicon.svg">
+  <link rel="shortcut icon" href="assets/img/nishok-favicon.png">
   <!--<< Bootstrap min.css >>-->
   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
   <!--<< Font Awesome.css >>-->
@@ -354,21 +355,25 @@
                     </li>
 
 
-                    <li>
-                      <a href="service.html">
+                    <li class="has-dropdown">
+                      <a href="javascript:void(0);">
                         Services
                         <i class="fas fa-chevron-down"></i>
                       </a>
 
+                      <ul class="submenu">
+                        <li>
+                          <a href="service.html">Our Services</a>
+                        </li>
+
+                        <li>
+                          <a href="robotic-joint-replacement.html">
+                            Robotic Joint Replacement
+                          </a>
+                        </li>
+                      </ul>
                     </li>
 
-                    <!-- <li>
-                      <a href="robotic-joint-replacement.html">
-                        Robotic Joint Replacement
-                        <i class="fas fa-chevron-down"></i>
-                      </a>
-
-                    </li> -->
 
 
                     <!-- <li>
@@ -542,6 +547,90 @@
         max-width: 100%;
       }
     }
+
+
+/* First Visit Section */
+.first-visit-section {
+  background: #f5f9fc;
+}
+
+.first-visit-section .section-title {
+  max-width: 760px;
+  margin: 0 auto 45px;
+}
+
+.first-visit-section .section-title p {
+  color: #666;
+  margin-top: 15px;
+  line-height: 1.7;
+}
+
+.first-visit-steps {
+  align-items: stretch;
+}
+
+.first-visit-card {
+  position: relative;
+  height: 100%;
+  padding: 35px 25px;
+  background: #fff;
+  border: 1px solid #e8eef4;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.first-visit-card:hover {
+  transform: translateY(-6px);
+  border-color: #2490EB;
+  box-shadow: 0 15px 35px rgba(36, 144, 235, 0.10);
+}
+
+.first-visit-number {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 38px;
+  font-weight: 700;
+  color: rgba(5, 0, 9, 0.1);
+}
+
+.first-visit-icon {
+  width: 62px;
+  height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf4fd;
+  border-radius: 12px;
+  color: #2490EB;
+  font-size: 25px;
+  margin-bottom: 25px;
+}
+
+.first-visit-card h4 {
+  font-size: 19px;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.first-visit-card p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  .first-visit-section .section-title {
+    margin-bottom: 30px;
+  }
+
+  .first-visit-card {
+    padding: 28px 22px;
+  }
+}
+
   </style>
 
   <!-- About Section3 Start -->
@@ -612,15 +701,15 @@
               <div class="section-title mb-0">
                 <span class="subtitle tz-sub-tilte tz-sub-anim  text-uppercase tx-subTitle">ABOUT US</span>
                 <h2 class="tx-title sec_title  tz-itm-title tz-itm-anim">
-                  Balaghat's Trusted Specialist Hospital
+                  Orthopedic and Skin Hospital in Balaghat
                 </h2>
               </div>
               <p class="about-text wow fadeInUp" data-wow-delay=".2s">
-                Nishok Hospital is a premier multi-specialty medical facility located in the heart of Balaghat, Madhya
-                Pradesh. Established with a clear vision of bringing world-class medical care to the people of Central
-                India, we have grown to become the most trusted name in Orthopedic and Dermatology healthcare across
-                Balaghat, Gondia, Waraseoni, and Seoni.
-                <br> From complex fracture surgeries to advanced skin treatments, our doctors bring specialist expertise
+                Nishok Hospital is located in Balaghat, Madhya Pradesh and provides orthopedic and dermatology services.
+                Consultations are available for patients from Balaghat and surrounding areas, including Gondia,
+                Waraseoni and Seoni.
+                <br> From From fracture care and joint replacement to acne, hair and laser skin treatments, our doctors
+                see patients from Balaghat, Gondia, Waraseoni and Seoni, our doctors bring specialist expertise
                 combined with deep compassion treating every patient with the care and dignity they deserve.
 
               </p>
@@ -664,9 +753,9 @@
 
         </h2>
         <p>Nishok Hospital is proud to serve the medical needs of patients not just from Balaghat city, but also from
-          the wider Balaghat district and neighboring regions including Gondia (Maharashtra), Waraseoni, and Seoni. Many
-          patients from rural areas of Madhya Pradesh travel to Nishok Hospital for specialist care they cannot find
-          locally.
+          the wider Balaghat district and neighboring regions including Gondia (Maharashtra), Waraseoni, and Seoni.
+          Patients visit Nishok Hospital from Balaghat and nearby towns for orthopedic and dermatology specialist care
+          they cannot find locally.
           We understand the trust patients place in us when they choose Nishok Hospital. That trust is the foundation of
           everything we do and we work every day to deserve it.
         </p>
@@ -693,8 +782,8 @@
               <i class="flaticon-social-care"></i>
             </div>
             <p>
-              To become Central India's leading destination for orthopedic and dermatological healthcare where every
-              patient walks out healthier, happier, and confident.
+              To improve access to orthopedic and dermatological care through clinical assessment, patient education and
+              individual treatment planning.
             </p>
           </div>
         </div>
@@ -752,12 +841,12 @@
     <video class="vedio-bg-video" autoplay muted loop playsinline>
       <source src="assets/img/videologo.mp4" type="video/mp4" />
     </video>
-    <!-- Counter Section -->
+
     <div class="counter-section">
       <div class="container">
         <div class="counter-wrapper zoom-effect-style">
 
-          <!-- Item 1: Satisfied Patients -->
+
           <div class="counter-items wow fadeInUp" data-wow-delay=".2s">
             <div class="icon">
               <img src="assets/img/home-1/counter/icon-01.png" alt="Satisfied patients icon" width="48" height="48" />
@@ -768,7 +857,7 @@
             </div>
           </div>
 
-          <!-- Item 2: Successful Surgeries -->
+
           <div class="counter-items wow fadeInUp" data-wow-delay=".4s">
             <div class="icon">
               <img src="assets/img/home-1/counter/icon-02.png" alt="Successful surgeries icon" width="48" height="48" />
@@ -779,7 +868,7 @@
             </div>
           </div>
 
-          <!-- Item 3: Replacement Surgeries -->
+
           <div class="counter-items wow fadeInUp" data-wow-delay=".6s">
             <div class="icon">
               <img src="assets/img/home-1/counter/icon-03.png" alt="Replacement surgeries icon" width="48"
@@ -791,7 +880,7 @@
             </div>
           </div>
 
-          <!-- Item 4: Laser & Cosmetic Procedures — was .6s (duplicate), now .8s -->
+
           <div class="counter-items wow fadeInUp" data-wow-delay=".8s">
             <div class="icon">
               <img src="assets/img/home-1/counter/icon-04.png" alt="Laser and cosmetic procedures icon" width="48"
@@ -834,8 +923,8 @@
                 </h2>
               </div>
               <p class="text wow fadeInUp" data-wow-delay=".5s">
-                At Nishok Hospital, we are equipped with modern medical infrastructure to provide accurate diagnosis,
-                effective treatment, and comfortable patient care in Balaghat.
+                Nishok Hospital’s facilities include orthopedic and dermatology consultation rooms, procedure facilities
+                and digital X-ray equipment.
               </p>
             </div>
           </div>
@@ -855,11 +944,14 @@
                       </li>
                       <li>
                         <i class="far fa-check"></i>
-                        Dermatology Procedure Room equipped for laser, PRP, HydraFacial & more
+                        Dermatology Procedure Room equipped for
+                        <a href="/service/laser-skin-rejuvenation.html" style="color: #2490EB;">Laser</a>,
+                        <a href="/service/prp-hair-loss-treatment.html" style="color: #2490EB;">PRP</a>,
+                        <a href="/service/hydrafacial-skin-treatment.html" style="color: #2490EB;">HydraFacial</a> & more
                       </li>
                       <li>
                         <i class="far fa-check"></i>
-                        Digital X-Ray & Imaging Facility
+                        Digital X-ray center in Balaghat
                       </li>
                       <li>
                         <i class="far fa-check"></i>
@@ -895,8 +987,89 @@
     </div>
   </section>
 
-  <!-- Team Section Start -->
-  <section class="team-section section-padding section-bg  fix">
+
+  
+<!-- First Visit Section Start -->
+<section class="first-visit-section section-padding fix">
+  <div class="container">
+
+    <div class="section-title text-center">
+      <span class="subtitle text-uppercase">YOUR FIRST VISIT</span>
+      <h2>What to Expect at Your First Visit</h2>
+      <p>
+        Whether you consult an orthopedic doctor in Balaghat or a
+        dermatologist in Balaghat, your first visit follows the same
+        simple steps.
+      </p>
+    </div>
+
+    <div class="row g-4 first-visit-steps">
+
+      <div class="col-xl-3 col-lg-6 col-md-6">
+        <div class="first-visit-card">
+          <span class="first-visit-number">01</span>
+          <div class="first-visit-icon">
+            <i class="fas fa-calendar-check"></i>
+          </div>
+          <h4>Book Your Appointment</h4>
+          <p>
+            Book your appointment by phone, WhatsApp or through
+            our online appointment form.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-xl-3 col-lg-6 col-md-6">
+        <div class="first-visit-card">
+          <span class="first-visit-number">02</span>
+          <div class="first-visit-icon">
+            <i class="fas fa-user-md"></i>
+          </div>
+          <h4>Consultation & Examination</h4>
+          <p>
+            Meet the doctor, discuss your concerns and undergo
+            a clinical examination.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-xl-3 col-lg-6 col-md-6">
+        <div class="first-visit-card">
+          <span class="first-visit-number">03</span>
+          <div class="first-visit-icon">
+            <i class="fas fa-x-ray"></i>
+          </div>
+          <h4>Tests If Needed</h4>
+          <p>
+            X-rays or other diagnostic tests are recommended
+            only when needed for further evaluation.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-xl-3 col-lg-6 col-md-6">
+        <div class="first-visit-card">
+          <span class="first-visit-number">04</span>
+          <div class="first-visit-icon">
+            <i class="fas fa-clipboard-list"></i>
+          </div>
+          <h4>Treatment Plan & Follow-up</h4>
+          <p>
+            Understand your treatment plan, next steps and
+            follow-up recommendations from the doctor.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- INSERT NEW FIRST VISIT SECTION HERE -->
+
+<!-- Team Section Start -->
+<section class="team-section section-padding section-bg fix">
     <div class="container">
       <div class="section-title-area align-items-end">
         <div class="section-title">
@@ -947,7 +1120,8 @@
               </div>
               <p>
                 Expert in acne treatment, PRP therapy, HydraFacial,
-                laser skin treatments, melasma & hair restoration. Balaghat's leading charma rog specialist.
+                laser skin treatments, melasma & hair restoration. Dermatology consultations for skin and hair
+                conditions in Balaghat.
               </p>
             </div>
           </div>
@@ -967,8 +1141,8 @@
                   <a href="tel:+38002020900">+918319569357</a></span>
               </div>
               <p>
-                Specialist in fractures, joint pain, arthritis, slip disc, and sports injuries. Trusted by thousands of
-                patients across Balaghat and Gondia.
+                Specialist in fractures, joint pain, arthritis, slip disc, and sports injuries. Provides orthopedic
+                consultations to patients across Balaghat and Gondia.
               </p>
             </div>
           </div>
@@ -984,7 +1158,7 @@
 
 
 
-  <section class="testimonial-section-1 section-padding pb-0 fix" style="background: #fff;">
+  <!-- <section class="testimonial-section-1 section-padding pb-0 fix" style="background: #fff;">
     <div class="shape float-bob-y">
       <img src="assets/img/home-1/testimonial/vector.png" alt="img" />
     </div>
@@ -1194,7 +1368,7 @@
         </div>
       </div>
     </div>
-  </section>
+  </section> -->
 
 
 

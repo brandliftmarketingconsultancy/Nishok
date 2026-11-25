@@ -8,7 +8,8 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="modinatheme">
-  <meta name="description" content="Get in touch with Nishok Hospital, Balaghat for bone or skin treatment. Booking an appointment is quick and easy. Call us or book online today.">
+  <meta name="description"
+    content="Get in touch with Nishok Hospital, Balaghat for bone or skin treatment. Booking an appointment is quick and easy. Call us or book online today.">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-34GX2229ZB"></script>
   <script>
@@ -22,7 +23,7 @@
   <!-- ======== Page title ============ -->
   <title>Contact Us | Nishok Hospital, Balaghat</title>
   <!--<< Favicon >>-->
-  <link rel="shortcut icon" href="assets/img/favicon.svg">
+  <link rel="shortcut icon" href="assets/img/nishok-favicon.png">
   <!--<< Bootstrap min.css >>-->
   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
   <!--<< Font Awesome.css >>-->
@@ -40,7 +41,7 @@
   <!--<< Nice Select.css >>-->
   <link rel="stylesheet" href="assets/css/nice-select.css">
   <!--<< Main.css >>-->
-  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/main.css?v=20261122">
 
 </head>
 
@@ -180,21 +181,25 @@
                     </li>
 
 
-                    <li>
-                      <a href="service.html">
+                    <li class="has-dropdown">
+                      <a href="javascript:void(0);">
                         Services
                         <i class="fas fa-chevron-down"></i>
                       </a>
 
+                      <ul class="submenu">
+                        <li>
+                          <a href="service.html">Our Services</a>
+                        </li>
+
+                        <li>
+                          <a href="robotic-joint-replacement.html">
+                            Robotic Joint Replacement
+                          </a>
+                        </li>
+                      </ul>
                     </li>
 
-                    <!-- <li>
-                      <a href="robotic-joint-replacement.html">
-                        Robotic Joint Replacement
-                        <i class="fas fa-chevron-down"></i>
-                      </a>
-
-                    </li> -->
 
 
                     <!-- <li>
@@ -375,8 +380,9 @@
     <div class="container pb-0">
       <div class="contact-appointment-wrapper-5 pb-0">
         <h1 class="text-center mb-4">Book Your Appointment at Nishok Hospital Balaghat</h1>
-        <p class="text-center mb-0">We are here to help. Whether you need to consult Dr. Shrey for bone or
-          joint concerns, or Dr. Amisha for skin and hair treatment, booking an
+        <p class="text-center mb-0">We are here to help. Whether you need an orthopedic doctor in Balaghat for bone or
+          joint concerns (Dr. Shrey Jain) or a dermatologist in Balaghat for skin and hair treatment (Dr. Amisha),
+          booking an
           appointment at Nishok Hospital is quick and easy.
           Fill the form below, call us, or send us a WhatsApp message.</p>
       </div>
@@ -613,12 +619,15 @@
     </div>
   </section>
 
-  <!-- Contact-info Section Start -->
+
+  <!-- Contact Info Section Start -->
   <section class="contact-info-section section-padding pt-0">
     <div class="container">
-      <div class="row g-4">
-        <div class="col-12 col-md-6 col-lg-4">
-          <div class="contact-info-box-items">
+      <div class="row g-4 align-items-stretch">
+
+        <!-- Phone -->
+        <div class="col-12 col-md-6 col-lg-4 d-flex">
+          <div class="contact-info-box-items contact-info-equal-card">
             <div class="icon">
               <i class="far fa-phone-alt"></i>
             </div>
@@ -628,31 +637,44 @@
             </div>
           </div>
         </div>
-        <div class="col-12 col-md-6 col-lg-4">
-          <div class="contact-info-box-items">
+
+        <!-- Email -->
+        <div class="col-12 col-md-6 col-lg-4 d-flex">
+          <div class="contact-info-box-items contact-info-equal-card">
             <div class="icon">
               <i class="far fa-envelope"></i>
             </div>
             <div class="content">
               <h6>Send Email</h6>
-              <a href="mailto:nishokhospital@gmail.com">nishokhospital@gmail.com</a>
+              <a href="mailto:nishokhospital@gmail.com">
+                nishokhospital@gmail.com
+              </a>
             </div>
           </div>
         </div>
-        <div class="col-12 col-md-6 col-lg-4">
-          <div class="contact-info-box-items">
+
+        <!-- Location -->
+        <div class="col-12 col-md-6 col-lg-4 d-flex">
+          <div class="contact-info-box-items contact-info-equal-card">
             <div class="icon">
               <i class="fal fa-map-marker-alt"></i>
             </div>
             <div class="content">
               <h6>Location</h6>
-              Chitragupt Nagar, Balaghat, Madhya Pradesh 481001
+              <p>
+                Ward no. 28, IF/8, opposite Kids Cloud School,
+                Mayur Nagar, Chitragupt Nagar, Balaghat,
+                Madhya Pradesh 481001
+              </p>
             </div>
           </div>
         </div>
+
       </div>
     </div>
   </section>
+  <!-- Contact Info Section End -->
+
 
   <section class="map-section fix">
     <div class="container">
@@ -687,10 +709,12 @@
             </div>
             <div class="content">
               <h5>From Gondia (Maharashtra)</h5>
-              <span class="d-block mb-2">Approx. 35–40 km</span>
+              <span class="d-block mb-2">Approx. 44 km</span>
               <p>
-                Take the Gondia–Balaghat Highway (NH 54 direction). Enter Balaghat city and proceed towards [landmark
-                near hospital]. Nishok Hospital is located at [address]. Look for our hospital signboard on the main
+                Take the Gondia–Balaghat Highway (NH 543 direction). Enter Balaghat city and proceed towards Near Ganesh
+                Hospital. Nishok Hospital is located at Ward no. 28, IF/8, opposite Kids Cloud School, Mayur nagar,
+                Ward no. 28, IF/8, opposite Kids Cloud School, Mayur nagar, Chitragupt Nagar, Balaghat, Madhya Pradesh
+                481001. Look for our hospital signboard on the main
                 road.
               </p>
             </div>
@@ -705,7 +729,8 @@
               <h5>From Waraseoni</h5>
               <span class="d-block mb-2">Approx. 30 km</span>
               <p>
-                Take the Waraseoni–Balaghat Road. Upon reaching Balaghat, continue to [landmark]. Nishok Hospital is
+                Take the Waraseoni–Balaghat Road. Upon reaching Balaghat, continue to Near Ganesh Hospital. Nishok
+                Hospital is
                 conveniently located nearby. Easy to find with signboards.
               </p>
             </div>
@@ -721,7 +746,8 @@
               <span class="d-block mb-2">Approx. 90 km</span>
               <p>
                 Travel via the Seoni–Balaghat route. Nishok Hospital is located centrally in Balaghat, close to
-                [landmark]. Our hospital is a well-known landmark for orthopedic and skin specialist care in Balaghat.
+                Near Ganesh Hospital. Nishok Hospital offers orthopedic and skin care in Balaghat and is easy to find
+                with the hospital signboard.
               </p>
             </div>
           </div>
@@ -732,6 +758,117 @@
                 </div> -->
     </div>
   </section>
+
+
+
+<!-- Contact FAQs Section Start -->
+<section class="contact-faq-section section-padding">
+  <div class="container">
+
+    <div class="contact-faq-heading text-center mb-5">
+      <span class="contact-faq-subtitle">NEED HELP?</span>
+      <h2>Contact FAQs</h2>
+      <p>
+        Find answers to common questions about appointments, our location,
+        and visiting Nishok Hospital, Balaghat.
+      </p>
+    </div>
+
+    <div class="contact-faq-list">
+
+      <!-- FAQ 1 -->
+      <div class="contact-faq-item active">
+        <button class="contact-faq-question"
+          id="contact-faq-question-1"
+          aria-expanded="true"
+          aria-controls="contact-faq-answer-1">
+          <span>How do I book an appointment at Nishok Hospital Balaghat?</span>
+          <span class="contact-faq-icon">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </button>
+
+        <div class="contact-faq-answer"
+          id="contact-faq-answer-1"
+          role="region"
+          aria-labelledby="contact-faq-question-1">
+          <p>
+            You can book an appointment using the
+            <a href="#nishokAppointmentForm">appointment form on this page</a>,
+            by calling
+            <a href="tel:+918319569357">+91 8319569357</a>,
+            or by sending a
+            <a href="https://wa.me/918319569357" target="_blank" rel="noopener noreferrer">
+              WhatsApp message
+            </a>.
+            Please mention whether you would like to consult
+            <a href="orthopedic-doctor-balaghat-dr-shrey.html">Dr. Shrey Jain</a>,
+            an orthopedic doctor in Balaghat, or
+            <a href="doctor-amisha.html">Dr. Amisha</a>,
+            a dermatologist in Balaghat.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="contact-faq-item">
+        <button class="contact-faq-question"
+          id="contact-faq-question-2"
+          aria-expanded="false"
+          aria-controls="contact-faq-answer-2">
+          <span>Where is Nishok Hospital in Balaghat?</span>
+          <span class="contact-faq-icon">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </button>
+
+        <div class="contact-faq-answer"
+          id="contact-faq-answer-2"
+          role="region"
+          aria-labelledby="contact-faq-question-2"
+          hidden>
+          <p>
+            Nishok Hospital is located at Ward No. 28, IF/8, opposite
+            Kids Cloud School, Mayur Nagar, Chitragupt Nagar,
+            Balaghat, Madhya Pradesh – 481001, near Ganpati Memorial Hospital.
+            You can also use the Google Maps location provided on this page
+            to find us.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="contact-faq-item">
+        <button class="contact-faq-question"
+          id="contact-faq-question-3"
+          aria-expanded="false"
+          aria-controls="contact-faq-answer-3">
+          <span>Can patients from nearby towns visit Nishok Hospital?</span>
+          <span class="contact-faq-icon">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </button>
+
+        <div class="contact-faq-answer"
+          id="contact-faq-answer-3"
+          role="region"
+          aria-labelledby="contact-faq-question-3"
+          hidden>
+          <p>
+            Yes. Patients visit Nishok Hospital from Gondia, Waraseoni,
+            Seoni, Mandla, and other nearby towns for orthopedic and
+            dermatology care. We recommend calling ahead so our team
+            can guide you on appointment timings and what to bring
+            for your consultation.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- Contact FAQs Section End -->
+
 
   <!-- Footer Section Start -->
   <footer class="footer-section section-bg-2 fix">
@@ -892,6 +1029,37 @@
   <script src="assets/js/ajax-mail.js"></script>
   <!--<< Main.js >>-->
   <script src="assets/js/main.js"></script>
+
+  <script>
+document.addEventListener("DOMContentLoaded", function () {
+  const faqItems = document.querySelectorAll(".contact-faq-item");
+
+  faqItems.forEach(function (item) {
+    const button = item.querySelector(".contact-faq-question");
+    const answer = item.querySelector(".contact-faq-answer");
+
+    button.addEventListener("click", function () {
+      const isOpen = button.getAttribute("aria-expanded") === "true";
+
+      faqItems.forEach(function (faqItem) {
+        const faqButton = faqItem.querySelector(".contact-faq-question");
+        const faqAnswer = faqItem.querySelector(".contact-faq-answer");
+
+        faqItem.classList.remove("active");
+        faqButton.setAttribute("aria-expanded", "false");
+        faqAnswer.hidden = true;
+      });
+
+      if (!isOpen) {
+        item.classList.add("active");
+        button.setAttribute("aria-expanded", "true");
+        answer.hidden = false;
+      }
+    });
+  });
+});
+  </script>
+
 </body>
 
 </html>

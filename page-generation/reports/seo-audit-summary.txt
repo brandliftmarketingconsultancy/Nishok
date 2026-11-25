@@ -1,0 +1,43 @@
+NISHOK HOSPITAL — PRE-DEPLOYMENT SEO, CONTENT, TECHNICAL AND DESIGN AUDIT
+Audit date: 2026-10-29 10:17
+Pages checked: 50 (30 orthopedic, 20 dermatology). Reference and temporary QA index excluded.
+Mapped inventory: 50; missing pages: 0; duplicate filenames: 0; duplicate intro groups: 0; duplicate complete FAQ groups: 0.
+
+Finding/check-row totals (overlap by page; not exclusive page dispositions):
+  PASS: 99
+  FAIL: 1
+  WARNING: 100
+  MANUAL REVIEW: 70
+  Total rows: 270
+
+By category:
+  Accessibility and image alt text: PASS 0; FAIL 0; WARNING 50; MANUAL REVIEW 0
+  Clinical content review: PASS 0; FAIL 0; WARNING 0; MANUAL REVIEW 50
+  Our Services destinations: PASS 0; FAIL 0; WARNING 0; MANUAL REVIEW 20
+  SEO and technical: PASS 50; FAIL 0; WARNING 0; MANUAL REVIEW 0
+  Source content accuracy: PASS 49; FAIL 1; WARNING 0; MANUAL REVIEW 0
+  Technical links and conversion: PASS 0; FAIL 0; WARNING 50; MANUAL REVIEW 0
+
+Workbook: worksheet 'New Landing Pages', 50 records; exact field mismatches between mapping CSV and workbook: 0.
+Source documents available: 4/4; unavailable: none.
+FAQ heading exactly 'Frequently Asked Questions': 50/50.
+Broken local links: 0; missing local CSS/JS/image/CSS URL assets: 0.
+Related Care labels and destinations match the internal-link document for 50/50 pages.
+
+Priority issues:
+1. FAIL: spine-doctor-balaghat.html FAQ answer 1 reads 'A s pine doctor' instead of source wording 'A spine doctor'. Correct the text/anchor boundary and recheck.
+2. WARNING: every page has five href='#' anchors; the newsletter form also uses action='#'. Confirm behavior or replace placeholders with approved destinations/controls.
+3. WARNING: every page has six generic template image alt values ('img'/'logo-img'); doctor portraits have descriptive alt text.
+4. MANUAL REVIEW: clinician approval is required for all medical copy. All 20 dermatology pages show service labels without verified destination URLs.
+
+Design and behavior:
+Key page sections, header/footer, doctor placement, intro card, service area, FAQ accordion, related-care area, appointment form, shared CSS/JS references, Analytics config and form endpoint match the reference conventions in static checks.
+The .ob-lead paragraph is absent on all generated pages while the complete opening copy remains in .ob-intro-card. This is the earlier requested duplicate-removal behavior and intentionally differs from the reference's separate lead paragraph; representative desktop screenshots showed no residual blank space.
+The source FAQ headings differed at priorities 42, 43 and 50; the visible generated FAQ heading is standardized on all 50. Priority 42 has the page title in the source record label and again as the intended content heading, but only one H1 is rendered.
+Sample local browser tests: reference plus one orthopedic and one dermatology page returned HTTP 200; doctor images loaded, inline intro links computed to the expected blue, sample FAQ accordions opened, and the sampled 390px mobile page had no horizontal overflow.
+JSON-LD parsed as Hospital, Physician and BreadcrumbList; no FAQPage schema is present. This is not invalid JSON or a validity failure; FAQPage markup is optional.
+
+External/browser limitations:
+No live production URL/status, indexing, Search Console, rankings, Core Web Vitals, or external destination status was checked. Browser checks were representative only, not a 50-page/all-viewport sweep.
+Appointment/newsletter forms were not submitted; external analytics/service delivery and live page behavior require deployment-side verification. No full W3C HTML or accessibility conformance audit was run.
+All four source files were available. Source matching does not independently prove medical claims clinically accurate.

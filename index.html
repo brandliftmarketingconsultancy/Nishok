@@ -9,7 +9,8 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="author" content="modinatheme" />
-  <meta name="description" content="Looking for good orthopedic or skin treatment in Balaghat? Nishok Hospital brings both specialties under one roof. Book an appointment today.">
+  <meta name="description"
+    content="Looking for good orthopedic or skin treatment in Balaghat? Nishok Hospital brings both specialties under one roof. Book an appointment today.">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-34GX2229ZB"></script>
   <script>
@@ -21,9 +22,9 @@
   </script>
 
   <!-- ======== Page title ============ -->
-  <title>Best Bone & Skin Clinic | Nishok Hospital, Balaghat</title>
+  <title>Bone & Skin Clinic | Nishok Hospital, Balaghat</title>
   <!--<< Favicon >>-->
-  <link rel="shortcut icon" href="assets/img/favicon.svg" />
+  <link rel="shortcut icon" href=" assets/img/nishok-favicon.png" />
   <!--<< Bootstrap min.css >>-->
   <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
   <!--<< Font Awesome.css >>-->
@@ -967,21 +968,25 @@
                     </li>
 
 
-                    <li>
-                      <a href="service.html">
+
+                    <li class="has-dropdown">
+                      <a href="javascript:void(0);">
                         Services
                         <i class="fas fa-chevron-down"></i>
                       </a>
 
+                      <ul class="submenu">
+                        <li>
+                          <a href="service.html">Our Services</a>
+                        </li>
+
+                        <li>
+                          <a href="robotic-joint-replacement.html">
+                            Robotic Joint Replacement
+                          </a>
+                        </li>
+                      </ul>
                     </li>
-
-                    <!-- <li>
-                      <a href="robotic-joint-replacement.html">
-                        Robotic Joint Replacement
-                        <i class="fas fa-chevron-down"></i>
-                      </a>
-
-                    </li> -->
 
 
                     <!-- <li>
@@ -1061,13 +1066,12 @@
         <div class="col-lg-6">
           <div class="hero-content">
             <h1 class="wow fadeInUp" data-wow-delay=".2s">
-              Best Hospital in Balaghat for Bone & Skin Treatment
+              Bone & Skin Treatment Hospital in Balaghat
             </h1>
             <p class="wow fadeInUp" data-wow-delay=".3s">
-              Balaghat's most trusted destination for Dermatology and Orthopedic care.
-              Whether you are suffering from skin conditions like acne,
-              pigmentation, or hair loss or joint pain, fractures, back problems, our specialist doctors are here to
-              help.
+              Nishok Hospital is a bone and skin clinic in Balaghat offering orthopedic and dermatology consultations.
+              Whether you need a skin clinic for acne, pigmentation or hair loss, or a bone clinic for joint pain,
+              fractures or back problems, our doctors are here to help.
 
 
             </p>
@@ -1565,6 +1569,56 @@
         width: 100%;
       }
     }
+
+
+    .areas-serve-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  .areas-serve-tile {
+    background: #fff;
+    border: 1px solid #e8e8e8;
+    border-radius: 14px;
+    padding: 22px 20px;
+    text-align: center;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .areas-serve-tile:hover {
+    border-color: #1D9E75;
+    box-shadow: 0 6px 20px rgba(6, 3, 48, 0.08);
+  }
+  .areas-serve-town {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #0d1f4e;
+    margin: 0 0 14px;
+  }
+  .areas-serve-town i { color: #1D9E75; font-size: 16px; }
+  .areas-serve-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .areas-serve-links a {
+    display: block;
+    padding: 9px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 0.2s, color 0.2s;
+  }
+  .areas-serve-links a.ortho { background: #E1F5EE; color: #0F6E56; }
+  .areas-serve-links a.ortho:hover { background: #1D9E75; color: #fff; }
+  .areas-serve-links a.skin { background: #e8f0fe; color: #1a56c4; }
+  .areas-serve-links a.skin:hover { background: #1a73e8; color: #fff; }
   </style>
   </head>
 
@@ -1585,15 +1639,14 @@
           <div class="eyebrow">🤖 Now Available in Balaghat</div>
 
           <div class="htitle">
-            Care With<br>
-            <span class="acc">Surgeon Precision</span><br>
+            Robotic-Assisted <br>
+            <span class="acc"> Joint Replacement</span><br>
             With World Best
           </div>
 
           <p class="hdesc">
-            Balaghat's most advanced robotic joint replacement surgery — now at Samadhan Hospital.
-            Dr. Shrey Jain brings world-class MISSO robotic technology for permanent solutions
-            to knee and joint problems.
+            Dr. Shrey Jain provides assessment for robotic-assisted knee replacement in Balaghat. Contact the hospital
+            to confirm the operating location, suitability, treatment options and associated risks.
           </p>
 
           <div class="doc-card">
@@ -1606,9 +1659,9 @@
 
           <div class="badges">
             <div class="b">🤖 Robotic Precision</div>
-            <div class="b">🩸 Minimal Blood Loss</div>
-            <div class="b">🏃 Quicker Recovery</div>
-            <div class="b">🛡️ Long-Lasting Results</div>
+            <div class="b">🩸 Clinical Assessment</div>
+            <div class="b">🏃 Surgical Planning</div>
+            <div class="b">🛡️ Rehabilitation Guidance</div>
           </div>
 
           <div class="ibar">
@@ -1733,15 +1786,15 @@
           <!-- Heading -->
           <h2
             style="font-size: 28px; font-weight: 600; color: #1a1a1a; max-width: 600px; margin: 0 auto 14px; line-height: 1.4;">
-            Trusted Healthcare in the Heart of Balaghat
+            Orthopedic and Skin Care in the Heart of Balaghat
           </h2>
 
           <!-- Description -->
           <p style="font-size: 15px; color: #666; max-width: 600px; margin: 0 auto 36px; line-height: 1.8;">
             At Nishok Hospital, we combine specialist medical expertise with modern technology and a patient-first
             approach.
-            Our facility provides comfortable, accurate, and effective treatment for orthopedic and dermatological
-            conditions — all under one roof in Balaghat.
+            Our facility provides consultations, assessment and treatment planning for orthopedic and dermatological
+            conditions in Balaghat.
           </p>
 
           <!-- Doctor Cards -->
@@ -1754,7 +1807,8 @@
                 <img src="assets/img/home-1/team/team-02.png" alt="Dr. Amisha"
                   style="width: 100%; height: 100%; object-fit: cover; display: block;" />
               </div>
-              <p style="font-size: 15px; font-weight: 600; color: #1a1a1a; margin: 0 0 8px;">Leading Dermatologist</p>
+              <p style="font-size: 15px; font-weight: 600; color: #1a1a1a; margin: 0 0 8px;">Experienced Dermatologist
+              </p>
               <p style="font-size: 13px; color: #777; margin: 0; line-height: 1.6;">
                 Dr. Amisha — Skin, Hair, Laser &amp; Advanced Aesthetic Treatments
               </p>
@@ -1939,7 +1993,7 @@
                 <i class="flaticon-good-heart" style="color:#854F0B; font-size:20px;"></i>
               </div>
               <h3 style="font-size:20px; font-weight:600; color:#ffffff; margin:0; line-height:1.3;">
-                Advanced Skin &amp; Hair Care Solutions
+                Skin &amp; Hair Care in Balaghat
               </h3>
             </div>
             <p style="font-size:14px; color:rgba(255,255,255,0.75); margin:0 0 0 56px; line-height:1.6;">
@@ -2023,8 +2077,8 @@
               </h3>
             </div>
             <p style="font-size:14px; color:rgba(255,255,255,0.75); margin:0 0 0 56px; line-height:1.6;">
-              Our orthopedic specialists provide advanced treatment for bone, joint, and muscle conditions — helping
-              you recover faster and move pain-free.
+              Our orthopedic services include assessment and treatment of bone, joint and muscle conditions, with
+              rehabilitation planned according to individual needs.
             </p>
           </div>
 
@@ -2066,8 +2120,8 @@
                       replacement for severe arthritis and joint damage</li>
                     <li style="font-size:12px; color:#555; line-height:1.7; padding:2px 0;">Hip replacement surgeries
                       for fractures, avascular necrosis, and painful arthritis</li>
-                    <li style="font-size:12px; color:#555; line-height:1.7; padding:2px 0;">Faster recovery protocols
-                      focused on early mobilization and pain relief</li>
+                    <li style="font-size:12px; color:#555; line-height:1.7; padding:2px 0;">Postoperative care protocols
+                      covering mobilization, pain management and rehabilitation</li>
                   </ul>
                 </li>
 
@@ -2101,7 +2155,7 @@
                     <li style="font-size:12px; color:#555; line-height:1.7; padding:2px 0;">Specialized care for ACL
                       tears, sports trauma, and joint instability</li>
                     <li style="font-size:12px; color:#555; line-height:1.7; padding:2px 0;">Rehabilitation programs
-                      designed for faster return to sports and daily activities</li>
+                      supporting a gradual return to sports and daily activities</li>
                   </ul>
                 </li>
 
@@ -2325,7 +2379,7 @@
                 </div>
                 <p>
                   Expert in Acne Treatment, PRP Therapy, HydraFacial, Laser Skin Treatments, Melasma Management, and
-                  Hair Restoration. Recognized as one of Balaghat’s leading Skin & Hair Specialists.
+                  Hair Restoration. Provides consultations for skin and hair conditions at Nishok Hospital, Balaghat.
                 </p>
               </div>
             </div>
@@ -2345,8 +2399,8 @@
                     <a href="tel:+38002020900">+918319569357</a></span>
                 </div>
                 <p>
-                  Specialist in fractures, joint pain, arthritis, slip disc, and sports injuries. Trusted by thousands
-                  of patients across Balaghat and Gondia.
+                  Specialist in fractures, joint pain, arthritis, slip disc, and sports injuries. Provides orthopedic
+                  consultations at Nishok Hospital, Balaghat.
                 </p>
               </div>
             </div>
@@ -2437,14 +2491,13 @@
         <div class="section-title text-center">
           <span class="subtitle tz-sub-tilte tz-sub-anim text-uppercase tx-subTitle">Who We Are</span>
           <h2 class="tx-title sec_title tz-itm-title tz-itm-anim">
-            Balaghat's Trusted Specialist Hospital
+            Orthopedic and Skin Hospital in Balaghat
           </h2>
-          <p>Nishok Hospital is a premier multi-specialty medical facility located in the heart of Balaghat, Madhya
-            Pradesh. Established with a clear vision of bringing world-class medical care to the people of Central
-            India, we have grown to become the most trusted name in Orthopedic and Dermatology healthcare across
-            Balaghat, Gondia, Waraseoni, and Seoni.
-            From complex fracture surgeries to advanced skin treatments, our doctors bring specialist expertise combined
-            with deep compassion treating every patient with the care and dignity they deserve.
+          <p>Nishok Hospital is located in Balaghat, Madhya Pradesh and provides orthopedic and dermatology services.
+            Consultations are available for patients from Balaghat and surrounding areas, including Gondia, Waraseoni
+            and Seoni.
+            From fracture care and joint replacement to acne, hair and laser skin treatments, our doctors see patients
+            from Balaghat, Gondia, Waraseoni, Seoni and Mandla.
           </p>
         </div>
         <div class="row">
@@ -2469,8 +2522,8 @@
                 <i class="flaticon-social-care"></i>
               </div>
               <p>
-                To become Central India's leading destination for orthopedic and dermatological healthcare where every
-                patient walks out healthier, happier, and confident.
+                To improve access to orthopedic and dermatological care through clinical assessment, patient education
+                and individual treatment planning.
               </p>
             </div>
           </div>
@@ -2493,9 +2546,9 @@
 
 
     <!-- Testimonial Section5 Start -->
-    <section class="testimonial-section-1 section-padding pb-0 fix" style="background: #fff;">
+    <!-- <section class="testimonial-section-1 section-padding pb-0 fix" style="background: #fff;">
       <div class="shape float-bob-y">
-        <!-- <img src="assets/img/home-1/testimonial/vector.png" alt="img" /> -->
+        <img src="assets/img/home-1/testimonial/vector.png" alt="img" />
       </div>
       <div class="shape-2 float-bob-y">
         <img src="assets/img/home-1/testimonial/hand.png" alt="img" />
@@ -2703,7 +2756,7 @@
           </div>
         </div>
       </div>
-    </section>
+    </section> -->
 
     <!-- Brand Section Start -->
     <!-- <div class="brand-section section-padding fix">
@@ -2841,6 +2894,109 @@
       </div>
     </section> -->
 
+
+    <section class="areas-serve-section section-padding fix">
+  <div class="container">
+    <div class="section-title text-center">
+      <span class="subtitle tz-sub-tilte tz-sub-anim text-uppercase tx-subTitle">Areas We Serve</span>
+      <h2 class="tx-title sec_title tz-itm-title tz-itm-anim">
+        Areas We Serve
+      </h2>
+      <p>
+        Patients visit Nishok Hospital from Gondia, Seoni, Waraseoni, Mandla, Katangi, Baihar, Lanji,
+        Kirnapur and Lalbarra.
+      </p>
+    </div>
+
+    <div class="areas-serve-grid">
+
+      <!-- Gondia -->
+      <div class="areas-serve-tile">
+        <h3 class="areas-serve-town"><i class="fal fa-map-pin"></i> Gondia</h3>
+        <div class="areas-serve-links">
+          <a class="ortho" href="orthopedic-doctor-near-gondia.html">Orthopedic Doctor in Gondia</a>
+          <a class="skin" href="dermatologist-near-gondia.html">Skin Doctor in Gondia</a>
+        </div>
+      </div>
+
+      <!-- Seoni -->
+      <div class="areas-serve-tile">
+        <h3 class="areas-serve-town"><i class="fal fa-map-pin"></i> Seoni</h3>
+        <div class="areas-serve-links">
+          <a class="ortho" href="orthopedic-doctor-near-seoni.html">Orthopedic Doctor in Seoni</a>
+          <a class="skin" href="dermatologist-near-seoni.html">Skin Doctor in Seoni</a>
+        </div>
+      </div>
+
+      <!-- Waraseoni -->
+      <div class="areas-serve-tile">
+        <h3 class="areas-serve-town"><i class="fal fa-map-pin"></i> Waraseoni</h3>
+        <div class="areas-serve-links">
+          <a class="ortho" href="orthopedic-doctor-near-waraseoni.html">Orthopedic Doctor in Waraseoni</a>
+          <a class="skin" href="skin-clinic-near-waraseoni.html">Skin Doctor in Waraseoni</a>
+        </div>
+      </div>
+
+      <!-- Mandla -->
+      <div class="areas-serve-tile">
+        <h3 class="areas-serve-town"><i class="fal fa-map-pin"></i> Mandla</h3>
+        <div class="areas-serve-links">
+          <a class="ortho" href="orthopedic-hospital-near-mandla.html">Orthopedic Doctor in Mandla</a>
+          <a class="skin" href="skin-specialist-near-mandla.html">Skin Doctor in Mandla</a>
+        </div>
+      </div>
+
+      <!-- Katangi -->
+      <div class="areas-serve-tile">
+        <h3 class="areas-serve-town"><i class="fal fa-map-pin"></i> Katangi</h3>
+        <div class="areas-serve-links">
+          <a class="ortho" href="orthopedic-doctor-katangi.html">Orthopedic Doctor in Katangi</a>
+          <a class="skin" href="dermatologist-katangi.html">Skin Doctor in Katangi</a>
+        </div>
+      </div>
+
+      <!-- Baihar -->
+      <div class="areas-serve-tile">
+        <h3 class="areas-serve-town"><i class="fal fa-map-pin"></i> Baihar</h3>
+        <div class="areas-serve-links">
+          <a class="ortho" href="bone-specialist-near-baihar.html">Orthopedic Doctor in Baihar</a>
+          <a class="skin" href="dermatologist-baihar.html">Skin Doctor in Baihar</a>
+        </div>
+      </div>
+
+      <!-- Lanji -->
+      <div class="areas-serve-tile">
+        <h3 class="areas-serve-town"><i class="fal fa-map-pin"></i> Lanji</h3>
+        <div class="areas-serve-links">
+          <a class="ortho" href="orthopedic-doctor-near-lanji.html">Orthopedic Doctor in Lanji</a>
+          <a class="skin" href="skin-specialist-near-lanji.html">Skin Doctor in Lanji</a>
+        </div>
+      </div>
+
+      <!-- Kirnapur -->
+      <div class="areas-serve-tile">
+        <h3 class="areas-serve-town"><i class="fal fa-map-pin"></i> Kirnapur</h3>
+        <div class="areas-serve-links">
+          <a class="ortho" href="orthopedic-doctor-near-kirnapur.html">Orthopedic Doctor in Kirnapur</a>
+          <a class="skin" href="skin-specialist-near-kirnapur.html">Skin Doctor in Kirnapur</a>
+        </div>
+      </div>
+
+      <!-- Lalbarra -->
+      <div class="areas-serve-tile">
+        <h3 class="areas-serve-town"><i class="fal fa-map-pin"></i> Lalbarra</h3>
+        <div class="areas-serve-links">
+          <a class="ortho" href="joint-replacement-specialist-lalbarra.html">Orthopedic Doctor in Lalbarra</a>
+          <a class="skin" href="dermatologist-near-lalbarra.html">Skin Doctor in Lalbarra</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    
+
     <!-- Faq Section Start -->
     <section class="faq-section section-padding bg-cover"
       style="background-image: url(&quot;assets/img/home-1/faq-bg.jpg&quot;)">
@@ -2878,12 +3034,12 @@
                 <div class="faq-accordion">
                   <div class="accordion" id="accordion">
                     <div class="accordion-item mb-3 wow fadeInUp" data-wow-delay=".2s">
-                      <h5 class="accordion-header" id="headingOne">
+                      <h3 class="accordion-header" id="headingOne">
                         <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                           data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
                           Where is Nishok Hospital located?
                         </button>
-                      </h5>
+                      </h3>
                       <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
                         data-bs-parent="#accordion">
                         <div class="accordion-body">
@@ -2894,12 +3050,12 @@
                     </div>
 
                     <div class="accordion-item mb-3 wow fadeInUp" data-wow-delay=".4s">
-                      <h5 class="accordion-header" id="headingTwo">
+                      <h3 class="accordion-header" id="headingTwo">
                         <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                           data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
                           What services are available at Nishok Hospital?
                         </button>
-                      </h5>
+                      </h3>
                       <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
                         data-bs-parent="#accordion">
                         <div class="accordion-body">
@@ -2913,12 +3069,12 @@
                     </div>
 
                     <div class="accordion-item mb-3 wow fadeInUp" data-wow-delay=".6s">
-                      <h5 class="accordion-header" id="headingThree">
+                      <h3 class="accordion-header" id="headingThree">
                         <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                           data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
                           How can I book an appointment at Nishok Hospital?
                         </button>
-                      </h5>
+                      </h3>
                       <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
                         data-bs-parent="#accordion">
                         <div class="accordion-body">
@@ -2929,13 +3085,13 @@
                     </div>
 
                     <div class="accordion-item mb-3 wow fadeInUp" data-wow-delay=".6s">
-                      <h5 class="accordion-header" id="headingFour">
+                      <h3 class="accordion-header" id="headingFour">
                         <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                           data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
                           Who is the orthopedic doctor at Nishok Hospital?
                           <!-- Duplicate text can be edited -->
                         </button>
-                      </h5>
+                      </h3>
                       <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
                         data-bs-parent="#accordion">
                         <div class="accordion-body">
@@ -2945,19 +3101,39 @@
                       </div>
                     </div>
 
+                    <!-- FAQ 1 -->
                     <div class="accordion-item wow fadeInUp" data-wow-delay=".9s">
-                      <h5 class="accordion-header" id="headingFive">
+                      <h3 class="accordion-header" id="headingFive">
                         <button class="accordion-button" type="button" data-bs-toggle="collapse"
                           data-bs-target="#collapseFive" aria-expanded="true" aria-controls="collapseFive">
                           Who can benefit from your consulting services?
                         </button>
-                      </h5>
+                      </h3>
+
                       <div id="collapseFive" class="accordion-collapse collapse show" aria-labelledby="headingFive"
                         data-bs-parent="#accordion">
+
                         <div class="accordion-body">
-                          You can easily book through our website using the
-                          appointment form or by calling us directly for your
-                          treatments.
+                          Anyone with bone, joint, back or sports injury problems, or skin, hair and nail concerns.
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="accordion-item wow fadeInUp" data-wow-delay=".9s">
+                      <h3 class="accordion-header" id="headingSix">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                          data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                          Where Is Nishok Hospital Located?
+                        </button>
+                      </h3>
+
+                      <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix"
+                        data-bs-parent="#accordion">
+
+                        <div class="accordion-body">
+                          Ward no. 28, IF/8, opposite Kids Cloud School, Mayur nagar, Chitragupt Nagar, Balaghat, Madhya
+                          Pradesh 481001
                         </div>
                       </div>
                     </div>
